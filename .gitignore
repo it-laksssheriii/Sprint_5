@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Виртуальное окружение
+.venv/
+venv/
+
+# Настройки редакторов
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
